@@ -2,16 +2,16 @@ DELETE http://localhost:3333/book/6d92ac79-d428-4a9a-b9f6-e414970d0fda
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijk5OTI1ZWJjLWViODktNDNhMy1hMTZkLTc5ZGJjMjM2NzI3ZiIsIm5hbWUiOiJEYW5pZWwgc2lsdmEiLCJpYXQiOjE3ODI1MjYzMzcsImV4cCI6MTc4MjUyNzIzN30.FDzASx8sGpQTbHLIYbRnzg3yHOh8SEid4qobZf7Np6U
 
 ###
-GET http://localhost:3333/book?limit=5&page=1
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIxMDRkM2EwLTRjZGItNDk3YS1hOTQ5LTU2M2NiNzI0NTVkZiIsIm5hbWUiOiJEYW5pZWwgc2lsdmEiLCJpYXQiOjE3ODI1Mjg3MjgsImV4cCI6MTc4MjUyOTYyOH0.bP3jy-4ATVLauUUjQCYab1llEflKd5UpYy8yt60wDek
+GET http://localhost:3333/book?limit=5&page=1&search=dia
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE0Yzc1NWViLWE4NzEtNGMzMS1hMmZiLTZjMzUxMmYxOGQwNiIsIm5hbWUiOiJEYW5pZWwgc2lsdmEiLCJpYXQiOjE3ODMxMjc2NDgsImV4cCI6MTc4MzEyODU0OH0.w-RdDg2HvDRhjkJHLV5riWzmM3AU_K5ThBwgVNUPVl0
 
 ###
 POST http://localhost:3333/login
 Content-Type: application/json
 
 {
-    "email": "danielsilva@gmail.com",
-    "password": "danielsilva"
+    "email": "dandev@gmail.com",
+    "password": "dandev123"
 }
 
 ###
@@ -26,7 +26,7 @@ Content-Type: application/json
 ###
 POST http://localhost:3333/book
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIxMDRkM2EwLTRjZGItNDk3YS1hOTQ5LTU2M2NiNzI0NTVkZiIsIm5hbWUiOiJEYW5pZWwgc2lsdmEiLCJpYXQiOjE3ODI1MjgxODIsImV4cCI6MTc4MjUyOTA4Mn0.0JvLlC876nekkHbZ_v_qkbkEOjgu3SPwjv2tUC2EEx0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE0Yzc1NWViLWE4NzEtNGMzMS1hMmZiLTZjMzUxMmYxOGQwNiIsIm5hbWUiOiJEYW5pZWwgc2lsdmEiLCJpYXQiOjE3ODMwNDQ1MjYsImV4cCI6MTc4MzA0NTQyNn0.Ar79RFvbjw2eoFQgB6yYxJ40bDQuXLqvLJEyOnn3rew
 
 {
     "imageUrl": "https://m.media-amazon.com/images/I/71fWaI5myqL.jpg",

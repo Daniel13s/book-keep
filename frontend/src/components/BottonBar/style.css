@@ -1,0 +1,11 @@
+button {
+    background-color: transparent;
+    border: none;
+}
+#bar {
+    margin-top: 20px;
+    background-color: #CDEDF6;
+    padding: 25px;
+    display: flex;
+    justify-content: space-around;
+}

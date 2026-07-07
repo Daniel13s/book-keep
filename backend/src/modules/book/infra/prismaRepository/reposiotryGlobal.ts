@@ -8,17 +8,25 @@ export class PrismaRepository {
 
         return response
     }
-    async list(category: string, search: string, limit: number, page: number){
+    async list(category: string, search: string, limit: number, page: number, id:string){
         const response = await prisma.book.findMany({
             where: {
                 ...(search&&{
                     title: {
                         contains: search,
+                        mode: 'insensitive'
                     }
                 }),
                 ...(category&&{
                     category: {
                         contains: category,
+                        mode: 'insensitive'
+                    }
+                }),
+                ...(id&&{
+                    title: {
+                        contains: id,
+                        mode: "insensitive"
                     }
                 })
             },
