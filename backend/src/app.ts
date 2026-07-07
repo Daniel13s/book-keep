@@ -3,8 +3,15 @@ import { routesBook } from "./modules/book/book.route.js"
 import { routesMyBook } from "./modules/myBook/myBook.route.js"
 import { userRoute } from "./modules/user/user.route.js"
 import { AppError } from "./error/appError.js"
+import cors from "cors"
 
 export const app = express()
+
+app.use(cors({
+    origin: "http://localhost:5173",
+    methods: ["GET", "POST", "DELETE", "PUT", "PATCH"],
+    allowedHeaders: ["Content-Type", "Authorization"]
+}))
 
 app.use(express.json())
 

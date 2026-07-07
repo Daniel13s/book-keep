@@ -1,0 +1,33 @@
+h1 {
+    font-size: 25px;
+}
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#book {
+    width: 120px;
+    height: 200px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    img {
+        width: 100px;
+    }
+}
+#library {
+    display: grid;
+    margin-top: 25px;
+    grid-template-columns: 2fr 2fr;
+    justify-content: center;
+    place-items: center;
+    height: 58vh;
+    overflow-y: auto;
+    background-color: #5EB1BF;
+    border-radius: 0 0 50px 50px;
+}
+a {
+    text-decoration: none;
+}
